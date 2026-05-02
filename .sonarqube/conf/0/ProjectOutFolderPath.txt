@@ -1,0 +1,1 @@
+C:\Users\ktron\KafkaLogger\.sonarqube\out\0

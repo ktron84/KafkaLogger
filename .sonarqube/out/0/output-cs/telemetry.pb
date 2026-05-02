@@ -1,0 +1,1 @@
+:R-C:\Users\ktron\KafkaLogger\KafkaLogger.csprojòCSharp14

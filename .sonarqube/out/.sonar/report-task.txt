@@ -1,0 +1,6 @@
+projectKey=KafkaLogger
+serverUrl=http://192.168.58.171:9000
+serverVersion=26.4.0.121862
+dashboardUrl=http://192.168.58.171:9000/dashboard?id=KafkaLogger
+ceTaskId=60f3d180-04b5-43a7-8780-be1a1056a315
+ceTaskUrl=http://192.168.58.171:9000/api/ce/task?id=60f3d180-04b5-43a7-8780-be1a1056a315
